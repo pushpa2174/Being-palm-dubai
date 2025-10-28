@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BeingPalmDubai | Gallery</title>
+
+  <!-- Bootstrap CSS and Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      overflow: hidden;
+    }
+    .main-content {
+      width: 75%;
+      height: 100vh;
+      float: left;
+      overflow-y: auto;
+      background: #fff;
+    }
+    .right-section {
+      width: 25%;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      right: 0;
+      background-color: #e3f2fd;
+      border-left: 2px solid #ccc;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0;
+    }
+    .scrollable-content {
+      flex-grow: 1;
+      overflow-y: auto;
+      background: #fff;
+      padding: 20px;
+      scrollbar-width: none;
+    }
+    .scrollable-content::-webkit-scrollbar {
+      display: none;
+    }
+    .navbar {
+      background: #f9f9f9;
+      box-shadow: 0 2px 16px rgba(150,100,180,0.07);
+    }
+    .navbar-brand {
+      font-size: 1.25rem;
+      color: #77216f;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+    .nav-home {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #872d91;
+      margin-left: 18px;
+    }
+    .hero-img-container {
+      position: relative;
+      width: 100%;
+      height: 320px;
+      background: #ddd;
+    }
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-nav {
+      position: absolute;
+      top: 32px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      z-index: 2;
+    }
+    .hero-nav-link {
+      color: #fff;
+      background: rgba(134,45,145,0.87);
+      border-radius: 18px;
+      padding: 8px 18px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .hero-nav-link:hover, .hero-nav-link.active {
+      background: #fff;
+      color: #872d91;
+      border: 1.5px solid #872d91;
+    }
+    .offerings-title {
+      color: #872d91;
+      font-weight: 700;
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+    .offerings-section h2 {
+      font-size: 1.8rem;
+      line-height: 1.4;
+    }
+    .offerings-section p {
+      font-size: 1rem;
+      color: #333;
+    }
+    .offerings-section .btn {
+      font-weight: 600;
+      color: #872d91;
+      border-color: #872d91;
+    }
+    .offerings-section .btn:hover {
+      background: #872d91;
+      color: #fff;
+    }
+    .retreat-info {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      overflow: hidden;
+    }
+    .retreat-info img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .retreat-text {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 50%;
+      padding: 24px;
+      color: #222;
+      background: rgba(255, 255, 255, 0.5);
+      box-sizing: border-box;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- LEFT SECTION -->
+  <div class="main-content">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">BeingPalmDubai</a>
+        <div class="nav-home">Home</div>
+      </div>
+    </nav>
+
+    <!-- Hero section -->
+    <div class="hero-img-container">
+      <img src="Imagesz/image7.jpg" alt="Happy People" class="hero-img" />
+      <div class="hero-nav">
+        <a href="Gallary.html" class="hero-nav-link active">Gallery</a>
+        <a href="demo.html" class="hero-nav-link">About Us</a>
+        <a href="service.html" class="hero-nav-link">Services</a>
+        <a href="#" class="hero-nav-link">Contact Us</a>
+      </div>
+    </div>
+
+    <!-- Offerings -->
+    <section class="offerings-section my-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-7 mb-4 mb-md-0">
+            <div class="offerings-title">OFFERINGS</div>
+            <h2>We offer a range of services to help you improve your emotional wellness.</h2>
+          </div>
+          <div class="col-md-5 d-flex flex-column align-items-md-end align-items-start justify-content-between">
+            <p>We believe that everyone deserves access to high-quality mental health resources, and we are committed to making our services affordable and accessible to all.</p>
+            <a href="#" class="btn btn-outline-secondary mt-3">Start your Well<span>BEING</span> today</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <div class="container pb-5">
+      <div class="row text-center">
+        <div class="col-3">
+          <img src="Imagesz/image1.jpg" alt="corporate wellness" class="img-fluid mb-3" />
+          <h4>Corporate Wellness</h4>
+          <img src="Imagesz/image12.jpg" alt="Ayurveda" class="img-fluid mt-3" />
+          <h4>Ayurveda Retreats</h4>
+        </div>
+        <div class="col-3">
+          <img src="Imagesz/image9.jpg" alt="Half-Day Retreats" class="img-fluid mb-3" />
+          <h4>Half-Day Retreats</h4>
+          <img src="Imagesz/image3.jpg" alt="Emotional Wellness Retreats" class="img-fluid mt-3" />
+          <h4>Emotional Wellness Retreats</h4>
+        </div>
+        <div class="col-3">
+          <img src="Imagesz/image8.jpg" alt="Full-Day Retreats" class="img-fluid mb-3" />
+          <h4>Full-Day Retreats</h4>
+          <img src="Imagesz/image13.jpg" alt="Weight Management Retreats" class="img-fluid mt-3" />
+          <h4>Weight Management Retreats</h4>
+        </div>
+        <div class="col-3">
+          <img src="Imagesz/image2.jpg" alt="Detox & Cleanse Lifestyle Retreats" class="img-fluid mb-3" />
+          <h4>Detox & Cleanse Lifestyle Retreats</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Retreat Info Section -->
+    <div class="retreat-info">
+      <img src="Imagesz/image4.jpg" alt="Retreat Image" />
+      <div class="retreat-text">
+        <h1>HOLISTIC CORPORATE WELLNESS EXPERT</h1>
+        <p>Being a happiness strategist and community builder, Sumesh Gopal had the opportunity to invest many years in the field of holistic wellbeing, focusing on physical, mental and emotional wellbeing through detox and cleanse, emotional wellbeing, lifestyle, yoga and mindfulness retreats.</p>
+        <p>He specializes in corporate wellbeing helping corporate leaders retreat and savour each micro-moment, to reset their body, mind and being to supercharge their creativity, productivity, clarity of mind, build resilience and overcome burnout, stress and anxieties through mindfulness at work, falling in love with taking care of ourselves by igniting our inner spark, finding our meaning and purpose.</p>
+        <p>He believes that true happiness comes from within, and his aim is to help others tap into their inner strength and find balance and equanimity in all aspects of their lives and achieve peak performance.</p>
+      </div>
+    </div>
+
+    
+    <!-- Overlay Image/Text section -->
+    <div class="container-fluid px-0" style="position: relative; min-height:500px;">
+      <div style="position:relative; width:100%; height:540px; overflow:hidden;">
+
+        <!-- Background image -->
+        <img src="Imagesz/image6.jpg" alt="Wellbeing Hero" style="width:100%; height:100%; object-fit:cover;" />
+
+        <!-- Overlay -->
+        <div style="position:absolute; left:0; top:0; width:100%; height:100%; background: rgba(40, 60, 90, 0.24); z-index:1;"></div>
+i
+        <!-- Text block -->
+        <div style="position:absolute; left:0; top:0; width:100%; height:100%; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; z-index:2; padding-left:80px; padding-top:40px;">
+          <h1 style="font-size:2.7rem; font-weight:500; color:#fff; line-height:1.18;">
+            We believe that<br>
+            true happiness<br>
+            comes from<br>
+            within.
+          </h1>
+          <p style="font-size:1.1rem; color:#f8f9fa; margin-top:48px; max-width:570px;">
+            His aim is to help others tap into their inner strength and find balance and equanimity in all aspects of their lives and achieve peak performance.
+          </p>
+          <a href="#" class="btn btn-dark rounded-pill px-4 py-2 mt-5" style="font-size:1.13rem; font-weight:500;">
+            Book a session with <span style="font-weight:700;">BEING</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="container-fluid px-0" style="background: #000; color: #fff; border-top: 2px solid #fff;">
+      <div class="row align-items-center py-4">
+        <div class="col-md-6 d-flex justify-content-center justify-content-md-start mb-3 mb-md-0">
+          <span style="font-family: 'Alex Brush', 'Brush Script MT', cursive; font-size: 4rem; color: #fff; letter-spacing: 4px; font-weight: 500;">
+            Be:ing
+          </span>
+        </div>
+        <div class="col-md-6" style="font-size:1.13rem;">
+          <div style="font-weight:600; margin-bottom:10px;">
+            Being Emotional Wellness, ASA Clinics
+          </div>
+          <div style="margin-bottom:8px;">
+            The Retreat Palm Dubai M Gallery by Sofitel,<br>
+            East Crescent, Palm Jumeirah,<br>
+            Dubai, United Arab Emirates
+          </div>
+          <div style="margin-bottom:8px;">
+            <a href="mailto:suumesh@beingpalmdubai.com" style="color:#f8f9fa; text-decoration:underline;">
+              suumesh@beingpalmdubai.com
+            </a>
+          </div>
+          <div>
+            +971 52 6348539, +971 58 9829188
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- End main-content -->
+
+  <!-- Right Panel -->
+  <div class="right-section">
+    <div class="scrollable-content">
+      <div class="p-3 border-bottom">
+        <input type="text" class="form-control" placeholder="Make a comment" style="font-size:1.08rem;" />
+        <div class="px-4 pt-4 pb-2">
+          <div class="d-flex align-items-center">
+            <span style="font-size:1.6rem; color:#757575;">@</span>
+            <i class="bi bi-pin-angle" style="font-size:1.6rem; color:#757575; margin-left:14px;"></i>
+          </div>
+          <div class="d-flex justify-content-end mt-2">
+            <button class="btn btn-light me-2" disabled>Cancel</button>
+            <button class="btn btn-secondary" disabled>Submit</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-4 pt-4 pb-2">
+        <div class="d-flex align-items-center">
+          <input type="text" class="form-control" placeholder="Make a comment" style="font-size:1.08rem;" />
+          <div class="ms-3 d-flex align-items-center" style="gap:16px;">
+            <span style="font-size:1.6rem; color:#757575;">@</span>
+            <i class="bi bi-pin-angle" style="font-size:1.6rem; color:#757575; margin-left:14px;"></i>
+          </div>
+        </div>
+        <div class="d-flex justify-content-end mt-2">
+          <button class="btn btn-light me-2" disabled>Cancel</button>
+          <button class="btn btn-secondary" disabled>Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center p-3 border-top" style="font-size:1rem; color:#929292;">
+      <span>
+        <input type="checkbox" id="allScreenComments" />
+        <label for="allScreenComments" style="margin-left:7px;">All screen comments</label>
+      </span>
+      <span>
+        <i class="bi bi-eye" style="margin-right:18px;"></i>
+        <i class="bi bi-filter"></i>
+      </span>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

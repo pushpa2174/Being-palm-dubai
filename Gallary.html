@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #fafafa;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .main-row { height: 100vh; }
+    .left-panel {
+      height: 100vh;
+      background: #fff;
+      overflow-y: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      box-shadow: 0 6px 40px rgba(150, 100, 180, 0.08);
+    }
+    .left-panel::-webkit-scrollbar { display: none; }
+    .right-panel {
+      height: 100vh;
+      background: #f5f3fa;
+      overflow-y: auto;
+      padding: 40px 18px;
+      border-left: 2px solid #ede0f6;
+      min-width: 320px;
+    }
+    .navbar {
+      background: #f9f9f9;
+      box-shadow: 0 2px 16px rgba(150,100,180,0.07);
+    }
+    .navbar-brand {
+      font-size: 1.25rem;
+      color: #77216f;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+    .nav-home {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #872d91;
+      margin-left: 18px;
+    }
+    .hero-img-container {
+      position: relative;
+      width: 100%;
+      height: 320px;
+      background: #ddd;
+    }
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-nav {
+      position: absolute;
+      top: 32px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      z-index: 2;
+    }
+    .hero-nav-link {
+      color: #fff;
+      background: rgba(134,45,145,0.87);
+      border-radius: 18px;
+      padding: 8px 18px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .hero-nav-link:hover, .hero-nav-link.active {
+      background: #fff;
+      color: #872d91;
+      border: 1.5px solid #872d91;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">BeingPalmDubai</a>
+    <div class="nav-home">Home</div>
+  </div>
+</nav>
+<div class="container-fluid">
+  <div class="row main-row g-0">
+    <!-- Left panel -->
+    <div class="col-xl-9 col-lg-9 col-md-8 left-panel">
+      <div class="hero-img-container">
+        <img src="Imagesz/image5.jpg" alt="Happy People" class="hero-img">
+        <div class="hero-nav">
+          <a href="Gallary.html" class="hero-nav-link active">Gallery</a>
+          <a href="demo.html" class="hero-nav-link">About Us</a>
+          <a href="#" class="hero-nav-link">Services</a>
+          <a href="#" class="hero-nav-link">Contact Us</a>
+        </div>
+      </div>
+      <!-- Gallery Intro Section -->
+      <div class="container-fluid py-3" style="background:#f7eee7;">
+        <div class="row align-items-center">
+          <div class="col-md-7 px-md-4">
+            <div style="color:#5c5c5c; font-size:1.02rem; font-weight:500; margin-bottom:4px;">OFFERINGS</div>
+            <div style="font-size:2.1rem; font-weight:500; color:#232427;">
+              “Journey Through Emotions:<br>
+              A Visual Gallery of Emotional Wellness”
+            </div>
+          </div>
+          <div class="col-md-5 mt-4 mt-md-0 px-md-4 d-flex flex-column align-items-md-start align-items-center">
+            <div style="font-size:1.06rem; color:#454545; margin-bottom:16px;">
+              Immerse yourself in this captivating gallery as you connect<br>
+              with the power and depth of your own emotions, inspiring<br>
+              personal growth and a deeper understanding of your<br>
+              emotional well-being.
+            </div>
+            <button class="btn btn-outline-dark rounded-pill px-4 py-2" style="font-size:1.06rem; font-weight:500;">
+              Start your Well<span style="font-weight:800;">BEING</span> today
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Responsive FLEX GALLERY: 3 per row -->
+      <div class="container py-4">
+        <div class="row g-2 justify-content-center px-2">
+          <!-- Repeatable block: 3 images in a line -->
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (1).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (2).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (3).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (4).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (5).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <div class="col-md-4 d-flex justify-content-center">
+            <img src="Imagesz/gallary1 (6).png" class="img-fluid rounded-3" style="height:180px; object-fit:cover;">
+          </div>
+          <!-- More images as needed... -->
+        </div>
+      </div>
+      <!-- Hero section: text overlay on image -->
+        <div class="container-fluid px-0" style="position: relative; min-height:500px;">
+        <div style="position:relative; width:100%; height:540px; overflow:hidden;">
+
+            <!-- Background image -->
+            <img src="Imagesz/image6.jpg" alt="Wellbeing Hero" style="width:100%; height:100%; object-fit:cover;">
+            <!-- Overlay for darkening -->
+
+            <div style="
+            position:absolute; left:0; top:0; width:100%; height:100%;
+            background: rgba(40, 60, 90, 0.24);
+            z-index:1;">
+                </div>
+
+            <!-- Text block -->
+            <div style="
+            position:absolute; left:0; top:0; width:100%; height:100%;
+            display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+            z-index:2; padding-left:80px; padding-top:40px;">
+            
+            <h1 style="font-size:2.7rem; font-weight:500; color:#fff; line-height:1.18;">
+                We believe that<br>
+                true happiness<br>
+                comes from<br>
+                within.
+            </h1>
+            <p style="font-size:1.1rem; color:#f8f9fa; margin-top:48px; max-width:570px;">
+                his aim is to help others tap into their inner strength and find balance and equanimity in all aspects of their lives and achieve peak performance.
+            </p>
+            <a href="#" class="btn btn-dark rounded-pill px-4 py-2 mt-5" style="font-size:1.13rem; font-weight:500;">
+                Book a session with <span style="font-weight:700;">BEING</span>
+            </a>
+            </div>
+        </div>
+        </div>
+
+        <!-- Contact/Brand Footer Section: place directly below image/text section -->
+        <div class="container-fluid px-0" style="background: #000; color: #fff; border-top: 2px solid #fff;">
+        <div class="row align-items-center py-4">
+
+            <!-- Left: Logo (custom font or image) -->
+            <div class="col-md-6 d-flex justify-content-center justify-content-md-start mb-3 mb-md-0">
+            <span style="
+                font-family: 'Alex Brush', 'Brush Script MT', cursive;
+                font-size: 4rem;
+                color: #fff;
+                letter-spacing: 4px;
+                font-weight: 500;">
+                
+                Be:ing
+                </span>
+
+            </div>
+            <!-- Right: Contact info -->
+            <div class="col-md-6" style="font-size:1.13rem;">
+            <div style="font-weight:600; margin-bottom:10px;">
+                Being Emotional Wellness, ASA Clinics
+            </div>
+            <div style="margin-bottom:8px;">
+                The Retreat Palm Dubai M Gallery by Sofitel,<br>
+                East Crescent, Palm Jumeirah,<br>
+                Dubai, United Arab Emirates
+            </div>
+            <div style="margin-bottom:8px;">
+                suumesh@beingpalmdubai.com
+            </div>
+            <div>
+                +971 52 6348539, +971 58 9829188
+            </div>
+            </div>
+        </div>
+        </div>
+
+
+
+      
+      <!-- Right panel -->
+      <div class="col-xl-3 col-lg-3 col-md-4 right-panel">
+      <div class="d-flex flex-column h-100 justify-content-between" style="background: #fafafa; border-left: 2px solid #ececec; min-width:320px;">
+  <!-- Header: Comment Box -->
+        <div class="p-3 border-bottom">
+            <input type="text" class="form-control" placeholder="Make a comment" style="font-size:1.08rem;">
+             <div class="px-4 pt-4 pb-2">
+        <div class="d-flex align-items-center">
+            
+            
+            <span style="font-size:1.6rem; color:#757575;">@</span>
+            <i class="bi bi-pin-angle" style="font-size:1.6rem; color:#757575; margin-left:14px;"></i>
+            
+        
+        <div class="d-flex justify-content-end mt-2">
+            <button class="btn btn-light me-2" disabled>Cancel</button>
+            <button class="btn btn-secondary" disabled>Submit</button>
+            </div>
+        </div>
+        </div>
+        </div>
+
+    
+
+
+        <div class="px-4 pt-4 pb-2">
+        <div class="d-flex align-items-center">
+            <input type="text" class="form-control" placeholder="Make a comment" style="font-size:1.08rem;" />
+            <div class="ms-3 d-flex align-items-center" style="gap:16px;">
+            <span style="font-size:1.6rem; color:#757575;">@</span>
+            <i class="bi bi-pin-angle" style="font-size:1.6rem; color:#757575; margin-left:14px;"></i>
+            </div>
+        </div>
+        <div class="d-flex justify-content-end mt-2">
+            <button class="btn btn-light me-2" disabled>Cancel</button>
+            <button class="btn btn-secondary" disabled>Submit</button>
+            </div>
+        </div>
+        </div>
+
+
+        <!-- Footer: Controls and Icons -->
+        <div class="d-flex justify-content-between align-items-center p-3 border-top" style="font-size:1rem; color:#929292;">
+            <span>
+            <input type="checkbox" id="allScreenComments">
+            <label for="allScreenComments" style="margin-left:7px;">All screen comments</label>
+            </span>
+            <span>
+            <i class="bi bi-eye" style="margin-right:18px;"></i>
+            <i class="bi bi-filter"></i>
+            </span>
+        </div>
+        </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
